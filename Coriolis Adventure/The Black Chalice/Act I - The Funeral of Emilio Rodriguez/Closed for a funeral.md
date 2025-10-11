@@ -1,0 +1,3 @@
+Near the southern edge of the Bazaar is the small stand where Valeria Rodriguez normally sells savoury pastries and hand-crafted woven baskets. The stand is quiet now, with a large picture depicting a young man (Emilio) surrounded with paper flowers and prayers to the Icons.
+
+A successful CULTURE test will enable a character to recognise the image as a funeral shrine. Additionally, if a character’s roll is a critical success, then they will also recall that such shrines are kept for the duration between the death of the person remembered and the funeral, typically a few days.

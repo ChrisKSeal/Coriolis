@@ -1,0 +1,1 @@
+Rio del Angeles is a mining camp far from the relative civilisation of the AYM metropolis. The difficult conditions of life in the camp have fostered a strong community, inured to hardship, yet welcoming and open.

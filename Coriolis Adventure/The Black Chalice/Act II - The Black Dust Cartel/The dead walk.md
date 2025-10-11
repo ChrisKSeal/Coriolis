@@ -1,0 +1,1 @@
+Invited to a service, another dead citizen rises from the dead and stalks the church as a darkbound
